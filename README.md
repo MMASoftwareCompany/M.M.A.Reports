@@ -208,7 +208,7 @@ He is also the founder and owner of:
 | Developer | Mostapha Mahmoud Abd El-Salam |
 | Company | M.M.A. Software Company |
 | Location | Cairo, Egypt |
-| Copyright | © 2026 M.M.A. All Rights Reserved. |
+| Copyright | © 2027 M.M.A. All Rights Reserved. |
 
 ## Official Links & Contact
 
@@ -232,7 +232,7 @@ M.M.A. Reports and its associated intellectual property are protected under appl
 
 The distribution of the Free Edition does not constitute a transfer of ownership or intellectual property rights to its users. All rights not expressly granted under the License Agreement remain reserved.
 
-**Copyright © 2026 M.M.A. All Rights Reserved.**
+**Copyright © 2027 M.M.A. All Rights Reserved.**
 
 ### License Agreement
 
