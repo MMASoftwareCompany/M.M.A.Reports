@@ -10,7 +10,8 @@
     <br>
     <a href="#product-information">Product Info</a> •
     <a href="#official-links--contact">Contact</a> •
-    <a href="#license--intellectual-property">License</a>
+    <a href="#license--intellectual-property">License</a> •
+    <a href="#downloads">Downloads</a>
   </p>
   <br>
   <p align="center">
@@ -238,3 +239,14 @@ The distribution of the Free Edition does not constitute a transfer of ownership
 The following document presents the M.M.A. Reports Free Edition License Agreement in both Arabic and English.
 
 ![M.M.A. Reports License Agreement](Images/License.jpg)
+
+ا
+## Downloads
+
+**Download Latest Version:**
+
+[ M.M.A. Reports – Latest Release ](https://github.com/MMASoftwareCompany/M.M.A.Reports/releases/latest)
+
+### Previous Releases
+
+- [M.M.A. Reports 1.0.0](https://github.com/MMASoftwareCompany/M.M.A.Reports/releases/tag/v1.0.0)
