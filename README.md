@@ -213,13 +213,6 @@ M.M.A. Reports and its associated intellectual property are protected under appl
 The distribution of M.M.A. Reports does not constitute a transfer of ownership or intellectual property rights to its users. All rights not expressly granted under the applicable License Agreement remain reserved.
 
 **Copyright © 2027 M.M.A. All Rights Reserved.**
-
-### License Agreement
-
-The following document presents the M.M.A. Reports License Agreement in both Arabic and English.
-
-![M.M.A. Reports License Agreement](Images/License.jpg)
-
 ا
 ## Downloads
 
