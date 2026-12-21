@@ -5,7 +5,6 @@
     <a href="#the-mma-reports-architecture">Architecture</a> •
     <a href="#screenshots">Screenshots</a> •
     <a href="#developed-for-software-developers">Developers</a> •
-    <a href="#free-edition">Free Edition</a> •
     <a href="#about-the-author--developer">Author</a>
     <br>
     <a href="#product-information">Product Info</a> •
@@ -33,8 +32,6 @@
 ## Professional Windows Reporting System
 
 **Engine • Designer • Viewer • Script Editor**
-
-**Free Edition**
 
 <br>
 
@@ -168,22 +165,6 @@ It provides an integrated set of reporting components that developers can use wh
 
 The system is suitable for developing, testing, and publishing both commercial and non-commercial software applications.
 
-## Free Edition
-
-M.M.A. Reports is distributed as a **Free Edition**, allowing developers to use its components without licensing fees.
-
-Developers are permitted to:
-
-- Use M.M.A. Reports in developing their own software applications.
-- Design and create reports for their applications.
-- Use the reporting components as part of their software projects.
-- Publish and distribute their applications for commercial or non-commercial purposes.
-- Redistribute the required M.M.A. Reports runtime files, including DLL and OCX components, as an integral part of their own applications.
-
-The applications, reports, report definitions, datasets, data, scripts, and other content created by developers remain their own property.
-
-Redistribution and use of M.M.A. Reports components are subject to the applicable Free Edition License Agreement.
-
 ## About the Author / Developer
 
 M.M.A. Reports was designed and developed by:
@@ -202,7 +183,6 @@ He is also the founder and owner of:
 | Property | Details |
 |---|---|
 | Product Name | M.M.A. Reports |
-| Edition | Free Edition |
 | Platform | Windows |
 | Architecture | Engine • Designer • Viewer • Scripting |
 | Developer | Mostapha Mahmoud Abd El-Salam |
@@ -224,19 +204,19 @@ He is also the founder and owner of:
 
 M.M.A. Reports is privately owned, proprietary software developed and published as an independent software product.
 
-The Free Edition is distributed without source code and is governed by the **M.M.A. Reports Free Edition License Agreement**.
+M.M.A. Reports is distributed under its applicable License Agreement.
 
 All intellectual property rights associated with M.M.A. Reports, including its software components, source code, internal implementation, algorithms, architectural design, product names, trademarks, and associated logos, are reserved exclusively by the respective rights holder.
 
 M.M.A. Reports and its associated intellectual property are protected under applicable intellectual property laws. Official registration and deposit details, where applicable, shall be supported by their corresponding legal records.
 
-The distribution of the Free Edition does not constitute a transfer of ownership or intellectual property rights to its users. All rights not expressly granted under the License Agreement remain reserved.
+The distribution of M.M.A. Reports does not constitute a transfer of ownership or intellectual property rights to its users. All rights not expressly granted under the applicable License Agreement remain reserved.
 
 **Copyright © 2027 M.M.A. All Rights Reserved.**
 
 ### License Agreement
 
-The following document presents the M.M.A. Reports Free Edition License Agreement in both Arabic and English.
+The following document presents the M.M.A. Reports License Agreement in both Arabic and English.
 
 ![M.M.A. Reports License Agreement](Images/License.jpg)
 
