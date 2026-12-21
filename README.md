@@ -33,7 +33,7 @@
 
 **Engine • Designer • Viewer • Script Editor**
 
-**Version 1.0.0 | Free Edition**
+**Free Edition**
 
 <br>
 
@@ -169,7 +169,7 @@ The system is suitable for developing, testing, and publishing both commercial a
 
 ## Free Edition
 
-M.M.A. Reports 1.0.0 is distributed as a **Free Edition**, allowing developers to use its components without licensing fees.
+M.M.A. Reports is distributed as a **Free Edition**, allowing developers to use its components without licensing fees.
 
 Developers are permitted to:
 
@@ -201,7 +201,6 @@ He is also the founder and owner of:
 | Property | Details |
 |---|---|
 | Product Name | M.M.A. Reports |
-| Version | 1.0.0 |
 | Edition | Free Edition |
 | Platform | Windows |
 | Architecture | Engine • Designer • Viewer • Scripting |
