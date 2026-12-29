@@ -1,5 +1,4 @@
 
-
 import json
 import os
 import urllib.request
@@ -84,6 +83,81 @@ def create_badge(filename, label, message):
         json.dump(data, file, ensure_ascii=False, indent=2)
 
 
+def create_dashboard(filename, views, downloads):
+
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg"
+    width="760" height="86" viewBox="0 0 760 86">
+
+    <rect x="0" y="0" width="367" height="86"
+          rx="14" fill="#193F35"/>
+
+    <rect x="375" y="0" width="383" height="86"
+          rx="14" fill="#192F50"/>
+
+    <!-- Downloads Icon -->
+    <g transform="translate(339,20)"
+       fill="none" stroke="#A8E8D0"
+       stroke-width="1.8" stroke-linecap="round"
+       stroke-linejoin="round">
+        <path d="M10 1 V13"/>
+        <path d="M5 8 L10 13 L15 8"/>
+        <path d="M3 15 V17 H17 V15"/>
+    </g>
+
+    <!-- Downloads Title -->
+    <text x="329" y="31"
+          text-anchor="end"
+          font-family="Arial, sans-serif"
+          font-size="11"
+          fill="#D5E9E1">
+        TOTAL DOWNLOADS
+    </text>
+
+    <!-- Downloads Value -->
+    <text x="354" y="68"
+          text-anchor="end"
+          font-family="Arial, sans-serif"
+          font-size="25"
+          font-weight="bold"
+          fill="#FFFFFF">
+        {downloads:,}
+    </text>
+
+    <!-- Views Icon -->
+    <g transform="translate(712,20)"
+       fill="none" stroke="#AFC8F5"
+       stroke-width="1.8" stroke-linecap="round"
+       stroke-linejoin="round">
+        <path d="M1 9 C5 1, 15 1, 19 9
+                 C15 17, 5 17, 1 9 Z"/>
+        <circle cx="10" cy="9" r="3"/>
+    </g>
+
+    <!-- Views Title -->
+    <text x="701" y="31"
+          text-anchor="end"
+          font-family="Arial, sans-serif"
+          font-size="11"
+          fill="#D5E0F3">
+        VIEWS · 14 DAYS
+    </text>
+
+    <!-- Views Value -->
+    <text x="740" y="68"
+          text-anchor="end"
+          font-family="Arial, sans-serif"
+          font-size="25"
+          font-weight="bold"
+          fill="#FFFFFF">
+        {views:,}
+    </text>
+
+    </svg>'''
+
+    with open(filename, "w", encoding="utf-8") as file:
+        file.write(svg)
+
+
 def main():
 
     output = Path("stats")
@@ -121,6 +195,12 @@ def main():
     create_badge(
         output / "downloads.json",
         "Downloads",
+        total_downloads
+    )
+
+    create_dashboard(
+        output / "dashboard.svg",
+        views["views_14_days"],
         total_downloads
     )
 
