@@ -9,24 +9,30 @@ REPO = "M.M.A.Reports"
 
 API = f"https://api.github.com/repos/{OWNER}/{REPO}"
 
-TOKEN = os.environ["TRAFFIC_TOKEN"]
-
-HEADERS = {
-    "Accept": "application/vnd.github+json",
-    "Authorization": f"Bearer {TOKEN}",
-    "X-GitHub-Api-Version": "2022-11-28"
-}
+TRAFFIC_TOKEN = os.environ["TRAFFIC_TOKEN"]
+GITHUB_TOKEN = os.environ["GITHUB_TOKEN"]
 
 
-def github_get(url):
-    request = urllib.request.Request(url, headers=HEADERS)
+def github_get(url, token):
+
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "Authorization": f"Bearer {token}",
+        "X-GitHub-Api-Version": "2022-11-28"
+    }
+
+    request = urllib.request.Request(url, headers=headers)
 
     with urllib.request.urlopen(request) as response:
         return json.loads(response.read().decode("utf-8"))
 
 
 def get_views():
-    data = github_get(f"{API}/traffic/views")
+
+    data = github_get(
+        f"{API}/traffic/views",
+        TRAFFIC_TOKEN
+    )
 
     return {
         "views_14_days": data["count"],
@@ -35,22 +41,27 @@ def get_views():
 
 
 def get_downloads():
+
     total = 0
     releases = []
     page = 1
 
     while True:
+
         data = github_get(
-            f"{API}/releases?per_page=100&page={page}"
+            f"{API}/releases?per_page=100&page={page}",
+            GITHUB_TOKEN
         )
 
         if not data:
             break
 
         for release in data:
+
             release_downloads = 0
 
             for asset in release.get("assets", []):
+
                 release_downloads += asset.get(
                     "download_count", 0
                 )
@@ -72,6 +83,7 @@ def get_downloads():
 
 
 def create_badge(filename, label, message):
+
     data = {
         "schemaVersion": 1,
         "label": label,
@@ -80,7 +92,13 @@ def create_badge(filename, label, message):
     }
 
     with open(filename, "w", encoding="utf-8") as file:
-        json.dump(data, file, ensure_ascii=False, indent=2)
+
+        json.dump(
+            data,
+            file,
+            ensure_ascii=False,
+            indent=2
+        )
 
 
 def create_dashboard(filename, views, downloads):
