@@ -1,22 +1,26 @@
-<div>
-  <p align="center">
-    <a href="#about">About</a> •
-    <a href="#key-features">Key Features</a> •
-    <a href="#the-mma-reports-architecture">Architecture</a> •
-    <a href="#screenshots">Screenshots</a> •
-    <a href="#developed-for-software-developers">Developers</a> •
-    <a href="#about-the-author--developer">Author</a>
-    <br>
-    <a href="#product-information">Product Info</a> •
-    <a href="#official-links--contact">Contact</a> •
-    <a href="#license--intellectual-property">License</a> •
-    <a href="#downloads">Downloads</a>
-  </p>
+ <div>
+
+<p align="center">
+  <a href="#about">About</a> •
+  <a href="#key-features">Key Features</a> •
+  <a href="#the-mma-reports-architecture">Architecture</a> •
+  <a href="#screenshots">Screenshots</a> •
+  <a href="#developed-for-software-developers">Developers</a> •
+  <a href="#about-the-author--developer">Author</a>
   <br>
-  <p align="center">
-    <a href="https://www.facebook.com/profile.php?id=61595658903074" target="_blank" rel="noopener noreferrer">Official Facebook Page</a> • 
-    <a href="https://www.facebook.com/Geographic.Egn" target="_blank" rel="noopener noreferrer">Egyptian Geographic</a>
-  </p>
+  <a href="#product-information">Product Info</a> •
+  <a href="#official-links--contact">Contact</a> •
+  <a href="#license--intellectual-property">License</a> •
+  <a href="#downloads">Downloads</a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://www.facebook.com/profile.php?id=61595658903074" target="_blank" rel="noopener noreferrer">Official Facebook Page</a> •
+  <a href="https://www.facebook.com/Geographic.Egn" target="_blank" rel="noopener noreferrer">Egyptian Geographic</a>
+</p>
+
 </div>
 
 <br>
@@ -28,7 +32,6 @@
 <img src="Images/MMA-Reports-Logo.png" width="180" alt="M.M.A. Reports Logo">
 
 # M.M.A. Reports
-# 1.0.0
 
 ## Professional Windows Reporting System
 
@@ -61,6 +64,7 @@ The core engine responsible for processing report data, performing calculations,
 - Supports database and data-file sources.
 - Accepts an external ADO Recordset or executes a SQL Query using a Connection String.
 - Provides data grouping and aggregation functions:
+
   `Sum`, `Average`, `Maximum`, `Minimum`, `Count`, `First`, and `Last`.
 - Supports mathematical formulas and expressions.
 - Handles report formatting and print preparation.
@@ -73,6 +77,7 @@ A visual environment for creating, organizing, and customizing professional repo
 - Supports four main report elements: `Field`, `Label`, `Image`, and `Line`.
 - Controls the position and size of individual objects or multiple selected objects.
 - Provides seven standard report sections:
+
   `Report Header`, `Page Header`, `Group Header`, `Detail`, `Group Footer`, `Page Footer`, and `Report Footer`.
 - Supports nested report groups.
 - Allows saving, reopening, and editing report designs.
@@ -193,10 +198,15 @@ He is also the founder and owner of:
 
 ## Official Links & Contact
 
-- **M.M.A. Reports – Official Facebook Page:** <br>
+- **M.M.A. Reports – Official Facebook Page:**  
   https://www.facebook.com/profile.php?id=61595658903074
-- **Egyptian Geographic Magazine – Official Facebook Page:** <br>
+
+- **Egyptian Geographic Magazine – Official Website:**  
+  https://egyptiangeographicmagazine.com
+
+- **Egyptian Geographic Magazine – Official Facebook Page:**  
   https://www.facebook.com/Geographic.Egn
+
 - **Official Website:** Coming Soon.
 - **Email:** MMASoftwareCompany@gmail.com
 - **Mobile:** +20 109 857 0165
@@ -214,13 +224,32 @@ M.M.A. Reports and its associated intellectual property are protected under appl
 The distribution of M.M.A. Reports does not constitute a transfer of ownership or intellectual property rights to its users. All rights not expressly granted under the applicable License Agreement remain reserved.
 
 **Copyright © 2027 M.M.A. All Rights Reserved.**
-ا
+
+---
+
 ## Downloads
 
 **Download Latest Version:**
 
-[ M.M.A. Reports – Latest Release ](https://github.com/MMASoftwareCompany/M.M.A.Reports/releases/latest)
+<p align="center">
+  <a href="https://github.com/MMASoftwareCompany/M.M.A.Reports/releases/latest">
+    <img src="https://img.shields.io/badge/Download-Latest%20Release-218B65?style=for-the-badge&logo=github&logoColor=white" alt="M.M.A. Reports Latest Release">
+  </a>
+</p>
 
 ### Previous Releases
 
-- [M.M.A. Reports 1.0.0](https://github.com/MMASoftwareCompany/M.M.A.Reports/releases/tag/v1.0.0)
+| Release | Download |
+|---|---|
+| **M.M.A. Reports 1.0.0** | [Download / Release Details](https://github.com/MMASoftwareCompany/M.M.A.Reports/releases/tag/v1.0.0) |
+
+For detailed information about each release, including its features, changes, improvements, and available download files, please visit the corresponding release page.
+
+---
+
+<p align="center">
+
+**M.M.A. Reports**  
+*Professional Windows Reporting System*
+
+</p>
