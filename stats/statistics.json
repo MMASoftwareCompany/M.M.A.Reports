@@ -6,6 +6,11 @@
   "total_downloads": 2,
   "releases": [
     {
+      "tag": "",
+      "name": "M.M.A. Reports v1.0.0",
+      "downloads": 0
+    },
+    {
       "tag": "v1.0.0",
       "name": "M.M.A. Reports 1.0.0 - 2027",
       "downloads": 2
