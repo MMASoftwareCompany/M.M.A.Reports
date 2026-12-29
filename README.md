@@ -45,22 +45,16 @@
 ---
 
 
+
 <p align="center">
 
   <img
-    src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/MMASoftwareCompany/M.M.A.Reports/main/stats/views.json&style=for-the-badge&labelColor=263445&color=3498DB"
-    alt="Project Views"
-  />
-
-  &nbsp;
-
-  <img
-    src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/MMASoftwareCompany/M.M.A.Reports/main/stats/downloads.json&style=for-the-badge&labelColor=263445&color=27AE60"
-    alt="Project Downloads"
+    src="https://raw.githubusercontent.com/MMASoftwareCompany/M.M.A.Reports/main/stats/dashboard.svg"
+    alt="M.M.A. Reports Statistics"
+    width="760"
   />
 
 </p>
-
 
 ## About
 
