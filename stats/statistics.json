@@ -1,9 +1,9 @@
 {
   "views": {
-    "views_14_days": 134,
-    "unique_visitors_14_days": 7
+    "views_14_days": 289,
+    "unique_visitors_14_days": 9
   },
-  "total_downloads": 2,
+  "total_downloads": 4,
   "releases": [
     {
       "tag": "",
@@ -13,7 +13,7 @@
     {
       "tag": "v1.0.0",
       "name": "M.M.A. Reports 1.0.0 - 2027",
-      "downloads": 2
+      "downloads": 4
     }
   ]
 }
