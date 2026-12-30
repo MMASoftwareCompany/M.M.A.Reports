@@ -12,20 +12,19 @@ API = f"https://api.github.com/repos/{OWNER}/{REPO}"
 TRAFFIC_TOKEN = os.environ["TRAFFIC_TOKEN"]
 GITHUB_TOKEN = os.environ["GITHUB_TOKEN"]
 
-
 def github_get(url, token):
 
     headers = {
         "Accept": "application/vnd.github+json",
         "Authorization": f"Bearer {token}",
-        "X-GitHub-Api-Version": "2022-11-28"
+        "X-GitHub-Api-Version": "2022-11-28",
+        "Cache-Control": "no-cache"
     }
 
     request = urllib.request.Request(url, headers=headers)
 
     with urllib.request.urlopen(request) as response:
         return json.loads(response.read().decode("utf-8"))
-
 
 def get_views():
 
@@ -39,12 +38,13 @@ def get_views():
         "unique_visitors_14_days": data["uniques"]
     }
 
-
 def get_downloads():
 
     total = 0
     releases = []
     page = 1
+
+    print("\nChecking release downloads:\n")
 
     while True:
 
@@ -60,11 +60,34 @@ def get_downloads():
 
             release_downloads = 0
 
+            print("Release:", release["tag_name"])
+
             for asset in release.get("assets", []):
 
-                release_downloads += asset.get(
+                asset_id = asset["id"]
+
+                asset_data = github_get(
+                    f"{API}/releases/assets/{asset_id}",
+                    GITHUB_TOKEN
+                )
+
+                downloads = asset_data.get(
                     "download_count", 0
                 )
+
+                release_downloads += downloads
+
+                print(
+                    "  ",
+                    asset["name"],
+                    "=",
+                    downloads
+                )
+
+            print(
+                "  Release Total:",
+                release_downloads
+            )
 
             total += release_downloads
 
@@ -79,8 +102,9 @@ def get_downloads():
 
         page += 1
 
-    return total, releases
+    print("\nTOTAL DOWNLOADS:", total)
 
+    return total, releases
 
 def create_badge(filename, label, message):
 
@@ -99,7 +123,6 @@ def create_badge(filename, label, message):
             ensure_ascii=False,
             indent=2
         )
-
 
 def create_dashboard(filename, views, downloads):
 
@@ -175,7 +198,6 @@ def create_dashboard(filename, views, downloads):
     with open(filename, "w", encoding="utf-8") as file:
         file.write(svg)
 
-
 def main():
 
     output = Path("stats")
@@ -222,10 +244,9 @@ def main():
         total_downloads
     )
 
-    print("Statistics updated successfully.")
+    print("\nStatistics updated successfully.")
     print("Views:", views["views_14_days"])
     print("Downloads:", total_downloads)
-
 
 if __name__ == "__main__":
     main()
